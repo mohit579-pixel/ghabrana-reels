@@ -1,0 +1,106 @@
+{
+  "title": "The Lake That Hides 500 Skeletons | Roopkund Mystery",
+  "alt_titles": [
+    "India's Skeleton Lake: Scientists Found Something They Can't Explain",
+    "Why Are There Hundreds of Skeletons in This Himalayan Lake?",
+    "The Roopkund Mystery: DNA Changed Everything"
+  ],
+  "thumbnail_text": "500 BODIES?",
+  "thumbnail_prompt": "a frozen turquoise Himalayan lake at night, human skulls half-buried in snow at the shore, a single glowing skull in the foreground, dramatic moonlight, high contrast",
+  "description": "High in the Indian Himalayas, at over 5,000 metres, sits a small frozen lake. Every summer, when the ice melts, hundreds of human skeletons appear on its shores.\n\nFor decades, people believed they all died in a single storm. Then a 2019 DNA study changed everything - and made the mystery even stranger.\n\n0:00 The lake of bones\n0:50 The discovery (1942)\n2:00 The old theories\n3:30 The DNA twist\n5:30 The hailstorm legend\n7:00 What really happened?\n\nSources: Harney et al., Nature Communications (2019); National Geographic (2019).\n\n#Roopkund #Mystery #History #India #Himalayas",
+  "tags": ["roopkund", "skeleton lake", "roopkund mystery", "indian history", "unsolved mysteries", "himalaya", "mystery documentary", "ancient dna", "history explained"],
+  "style": "dark cinematic digital painting, moody blue and amber lighting, painterly texture, consistent graphic novel style, no text, no watermark",
+  "voice": "onyx",
+  "voice_instructions": "Calm, deep documentary storyteller. Slow and suspenseful, with short dramatic pauses.",
+  "shorts": [
+    {"name": "short_1_skeletons", "scenes": [1, 2, 3], "hook": "This lake has hundreds of skeletons in it"},
+    {"name": "short_2_dna_twist", "scenes": [10, 11, 12], "hook": "DNA revealed something nobody expected"},
+    {"name": "short_3_iron_balls", "scenes": [15, 16, 17], "hook": "A folk song may explain everything"}
+  ],
+  "scenes": [
+    {
+      "narration": "High in the Indian Himalayas, more than five thousand metres above the sea, there is a small lake. For most of the year, it is frozen. Silent. Empty.",
+      "image": "a tiny frozen glacial lake surrounded by massive snowy Himalayan peaks, seen from far above, cold blue dawn light, mist"
+    },
+    {
+      "narration": "But every summer, when the ice melts, something terrible rises to the surface. Bones. Skulls. Hundreds of human skeletons, scattered across its shores.",
+      "image": "close view of a rocky lake shore with human skulls and bones scattered among stones, melting ice, eerie light"
+    },
+    {
+      "narration": "This is Roopkund. The locals have another name for it. Skeleton Lake. And for more than eighty years, nobody has been able to explain who these people were, or how they died.",
+      "image": "a lone wooden signpost in the snow near a mountain lake, ominous clouds gathering, bones faintly visible at the waterline"
+    },
+    {
+      "narration": "Our story begins in 1942. India is still under British rule, and the Second World War is raging. A forest ranger is patrolling these remote mountains when he looks down into the valley and freezes.",
+      "image": "a 1940s forest ranger in a wool coat standing on a snowy ridge, looking down in shock at a small lake below, wartime era"
+    },
+    {
+      "narration": "Around the edge of the lake lie human remains. Not one or two. Hundreds. Some still have hair. Some still have flesh, preserved by the freezing cold.",
+      "image": "a ranger kneeling beside preserved ancient remains in snow, his lantern casting long shadows, horror atmosphere without gore"
+    },
+    {
+      "narration": "At first, the British panicked. Their biggest fear was that these were Japanese soldiers who had secretly crossed into India, and died in the mountains. An invasion, hidden in the snow.",
+      "image": "British officers in a dim 1940s military tent studying a map of the Himalayas by lamplight, tense mood"
+    },
+    {
+      "narration": "But when investigators reached the lake, they realised something was wrong. These bodies were not fresh. They were far, far too old to be soldiers from this war.",
+      "image": "investigators in 1940s mountain gear examining old weathered bones beside a frozen lake, snow falling"
+    },
+    {
+      "narration": "So who were they? Over the years, the theories piled up. Some said they were an army of a lost Indian king, caught in a blizzard. Others said they were traders. Some even blamed a deadly epidemic.",
+      "image": "a montage-style painting: a medieval Indian army marching through snow, a merchant caravan, and a ghostly plague village, split into three panels"
+    },
+    {
+      "narration": "Early tests seemed to settle it. The remains appeared to be South Asian, and they seemed to date to around the same time, more than a thousand years ago. The answer looked simple. One group. One disaster. One terrible day.",
+      "image": "a scientist in a 2000s laboratory holding an ancient bone under a lamp, test tubes and microscopes around"
+    },
+    {
+      "narration": "Then, in 2019, scientists did something nobody had ever done before at Roopkund. They read the ancient DNA of thirty-eight skeletons. And the results broke the story wide open.",
+      "image": "glowing DNA double helix floating above a frozen mountain lake, scientific and mysterious, cinematic"
+    },
+    {
+      "narration": "Twenty-three of them had ancestry like people living in South Asia today. That part made sense. But fourteen of them had ancestry typical of the eastern Mediterranean. People whose closest relatives lived near Greece and Crete.",
+      "image": "a world map painted in old parchment style with a glowing line connecting the Greek islands to the Himalayas"
+    },
+    {
+      "narration": "And there was one more. A single person with Southeast Asian ancestry. Three completely different groups of people, all ending up dead, at the same tiny lake, in the middle of the Himalayas.",
+      "image": "three shadowy groups of travelers in different ancient clothing standing apart from each other on a snowy mountain path"
+    },
+    {
+      "narration": "But the biggest shock was the timing. The South Asian group died around the year 800. The Mediterranean group died around the year 1800. A thousand years apart.",
+      "image": "a split painting: medieval pilgrims in snow on the left, eighteenth-century European travelers in snow on the right, same lake between them"
+    },
+    {
+      "narration": "Think about that. This was not one disaster. Something killed people here again and again, across centuries. So what was it?",
+      "image": "a dark storm swirling over the frozen lake, lightning lighting up the peaks, a sense of a recurring curse"
+    },
+    {
+      "narration": "We can rule some things out. There were men and women among the dead. No weapons were found, and no signs of battle. And the people were healthy when they died, so it was not a disease.",
+      "image": "an archaeologist's notebook on a rock near the lake with crossed-out sketches of swords and a plague symbol, cold light"
+    },
+    {
+      "narration": "To find the answer, we have to listen to the mountains themselves. Every twelve years, thousands of pilgrims walk this route in the Nanda Devi Raj Jat, a sacred journey to worship the goddess Nanda Devi.",
+      "image": "a long line of Indian pilgrims with colorful flags and parasols winding along a high Himalayan trail, devotional atmosphere"
+    },
+    {
+      "narration": "And there is an old folk song from this region. It tells of a royal procession that angered the goddess. So she punished them. She sent down a storm of iron balls from the sky.",
+      "image": "a furious goddess figure formed from storm clouds above a royal procession on a mountain pass, giant hailstones falling, mythic painting"
+    },
+    {
+      "narration": "Here is the chilling part. Some of the skulls at Roopkund have fractures on the top of the head. Wounds that could have been caused by giant hailstones. And parasols, like those carried in the procession, were reportedly found among the remains.",
+      "image": "an ancient broken parasol half-buried in snow beside the lake, hailstones scattered around it, somber mood"
+    },
+    {
+      "narration": "So maybe the song is a memory. A warning passed down for a thousand years, about the day the sky killed a royal pilgrimage. That could explain the South Asian group.",
+      "image": "an old village singer by a fire at night, telling a story to children, mountains behind him"
+    },
+    {
+      "narration": "But it does not explain the others. Why were people from the Mediterranean walking to a remote lake in the Himalayas, in the eighteen hundreds? Even the scientists who studied them admit they cannot answer that.",
+      "image": "a lone European traveler in eighteenth-century clothing looking at the frozen lake, confused and lost, fog rolling in"
+    },
+    {
+      "narration": "Roopkund still keeps its secret. Every summer the ice melts, and the bones return, as if the lake wants us to keep asking. So what do you think happened here? Tell me in the comments. And if you love mysteries like this, subscribe. There are many more.",
+      "image": "the frozen lake at night under a sky full of stars, the bones glowing faintly in moonlight, peaceful but haunting"
+    }
+  ]
+}

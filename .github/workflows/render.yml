@@ -1,0 +1,65 @@
+name: Render new reels
+
+# Whenever a new reels/<series>/partN.json is pushed, render it in the cloud
+# (code-drawn visuals + free Edge Hindi voice) and commit the finished MP4 to
+# published/<series>/partN.mp4. Buffer then pulls the video from its raw URL.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "reels/**/*.json"
+      - "make_reel.py"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-render this script path (e.g. reels/metro/part3.json). Leave empty to render only missing parts."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Render
+        env:
+          VOICE_PROVIDER: edge
+          EDGE_VOICE_HI: hi-IN-MadhurNeural
+        run: |
+          if [ -n "${{ github.event.inputs.force }}" ]; then
+            python3 scripts/render_missing.py --force "${{ github.event.inputs.force }}"
+          else
+            python3 scripts/render_missing.py
+          fi
+
+      - name: Commit published videos
+        run: |
+          git config user.name "ghabrana-bot"
+          git config user.email "ghabrana-bot@users.noreply.github.com"
+          git add published/
+          if git diff --cached --quiet; then
+            echo "No new videos."
+          else
+            git commit -m "Render reels: $(git diff --cached --name-only | grep mp4 | xargs -n1 basename | tr '\n' ' ')"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+.DS_Store
+reels/*/work_*/
+reels/*/output/
+projects/*/voice/
+projects/*/images/
+projects/*/work/
+projects/*/output/
+assets/music.mp3
