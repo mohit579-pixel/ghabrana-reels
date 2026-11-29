@@ -474,9 +474,22 @@ def voice(text, out, dry, caption):
                 audio += ch["data"]
             elif ch["type"] == "WordBoundary":
                 marks.append([ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7])
+        if not audio:
+            raise RuntimeError("no audio received")
         out.write_bytes(bytes(audio))
         out.with_suffix(".json").write_text(json.dumps(marks))
-    asyncio.run(go())
+
+    import time
+    for attempt in range(1, 7):  # the free Edge voice service sometimes drops a request
+        try:
+            asyncio.run(go())
+            return
+        except Exception as e:
+            if out.exists():
+                out.unlink()
+            print(f"   voice retry {attempt}/6 ({e.__class__.__name__})", flush=True)
+            time.sleep(4 * attempt)
+    raise SystemExit("Edge voice failed 6 times - try again later.")
 
 
 # =============================================================== render
